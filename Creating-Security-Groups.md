@@ -1,0 +1,1 @@
+[Creating Security Groups in AWS](https://acloudguru.com/videos/acg-fundamentals/how-aws-security-groups-work?utm_campaign=11244863417&utm_source=google&utm_medium=cpc&utm_content=469352928666&utm_term=_&adgroupid=115625160932&gclid=EAIaIQobChMIg-KH8vXK-AIVbZBoCR3ajQmkEAAYASAAEgJ_MPD_BwE)
